@@ -1,12 +1,13 @@
-# ResEng — Reservoir Engineering Tools
+# CCA — Computational Core Analysis
 
-Landing page for reservoir engineering tools developed at TU Clausthal.
+Landing page for CoreFlood Lab, the core-analysis software developed at TU Clausthal.
 
 ## Tools
 
-- **One Phase** — Absolute permeability calculator (Darcy's Law)
-- **Two Phase** — Relative permeability calculator (Corey, Brooks-Corey, LET)
+- **Experiments**: two-phase flow, absolute permeability, centrifuge
+- **Interpretation**: optimizer comparison, history matching, joint fit
+- **Uncertainty**: Monte Carlo, posterior sampling
 
 ## Live site
 
-Hosted on GitHub Pages.
+Hosted on GitHub Pages: https://mammadov-7.github.io/ResEng/
